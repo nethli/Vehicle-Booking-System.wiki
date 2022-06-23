@@ -1,0 +1,1 @@
+This is the login page of the vehicle booking system. Here, the user have to login to the system by providing their username and the password. The user can be both customer or a driver.
